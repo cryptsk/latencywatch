@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+bun.lock
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dev.log
+server.log
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Misc
+.claude/
+.z-ai-config/
+local-*
+test/
+prompt/
+
+# LatencyWatch data
+latencywatch-targets.json
+
+# Cache
+.cache/
+.temp/
